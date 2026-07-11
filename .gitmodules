@@ -1,0 +1,3 @@
+[submodule "verif/UVM"]
+	path = verif/UVM
+	url = git@github.com:petrcechura/UVM.git
